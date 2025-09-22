@@ -1,7 +1,0 @@
-{
-  "functions": {
-    "api/send-telegram-contacto.js": {
-      "runtime": "nodejs18.x"
-    }
-  }
-}
